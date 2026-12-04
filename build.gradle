@@ -208,8 +208,9 @@ dependencies {
 
   testImplementation "org.springframework.boot:spring-boot-starter-test"
   testImplementation "org.springframework.boot:spring-boot-testcontainers"
-  testImplementation "io.rest-assured:rest-assured:7.0.0"
-  testImplementation "io.rest-assured:rest-assured:7.0.0"
+  testImplementation platform("io.rest-assured:rest-assured-bom:7.0.0")
+  testImplementation "io.rest-assured:rest-assured"
+  testImplementation "io.rest-assured:json-path-gpath"
   testImplementation "com.github.hmcts:fortify-client:1.4.10:all"
 
   //Integration test
